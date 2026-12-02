@@ -1,0 +1,13 @@
+{
+  "name": "slm9n",
+  "private": true,
+  "type": "module",
+  "packageManager": "pnpm@10.19.0",
+  "scripts": {
+    "card": "node scripts/card.mjs"
+  },
+  "dependencies": {
+    "@fontsource/inter-tight": "^5.2.5",
+    "satori": "^0.63.2"
+  }
+}
